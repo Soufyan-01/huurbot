@@ -1,10 +1,10 @@
 {
  "fails": {
-  "123Wonen": 1,
+  "123Wonen": 0,
   "BPD Woningfonds": 0,
   "Ikwilhuren (MVGM)": 0,
   "MijnDAK Midden-Holland": 0,
-  "Rotsvast": 468,
+  "Rotsvast": 469,
   "Stienstra Wonen": 0,
   "VB&T Verhuurmakelaars": 0,
   "Vesteda": 0
@@ -126,6 +126,7 @@
   "https://middenholland.mijndak.nl/HuisDetails?PublicatieId=392361": 1796058675.429378,
   "https://middenholland.mijndak.nl/HuisDetails?PublicatieId=392372": 1795539688.0553753,
   "https://middenholland.mijndak.nl/HuisDetails?PublicatieId=393353": 1796054221.7306933,
+  "https://middenholland.mijndak.nl/HuisDetails?PublicatieId=393380": 1796168654.0864394,
   "https://vbtverhuurmakelaars.nl/woning/gouda-vest-7-d": 1792752817.4736712,
   "https://www.123wonen.nl/huur/gouda/hoekwoning/johanna+westenengweg-164-44": 1793907331.9819112,
   "https://www.rotsvast.nl/huren/anna-van-hensbeeksingel-gouda-h102510924/": 1793100851.7891796,
