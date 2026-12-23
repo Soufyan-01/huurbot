@@ -1,10 +1,10 @@
 {
  "fails": {
   "123Wonen": 0,
-  "BPD Woningfonds": 1,
+  "BPD Woningfonds": 2,
   "Ikwilhuren (MVGM)": 0,
   "MijnDAK Midden-Holland": 0,
-  "Rotsvast": 941,
+  "Rotsvast": 0,
   "Stienstra Wonen": 0,
   "VB&T Verhuurmakelaars": 0,
   "Vesteda": 0
@@ -177,6 +177,7 @@
   "https://www.rotsvast.nl/huren/limaweg-waddinxveen-h102511683/": 1797338902.5548162,
   "https://www.rotsvast.nl/huren/limaweg-waddinxveen-h102511725/": 1792748088.9558456,
   "https://www.rotsvast.nl/huren/limaweg-waddinxveen-h102511745/": 1797338902.5548277,
+  "https://www.rotsvast.nl/huren/naaierstraat-gouda-h102511881/": 1798016273.824488,
   "https://www.rotsvast.nl/huren/peperstraat-gouda-h102511886/": 1792748088.9558418,
   "https://www.rotsvast.nl/huren/sint-anthoniestraat-gouda-h102511539/": 1797844755.338715,
   "https://www.rotsvast.nl/huren/sint-anthoniestraat-gouda-h102511816/": 1793879411.9806883,
