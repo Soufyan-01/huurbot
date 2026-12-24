@@ -1,10 +1,10 @@
 {
  "fails": {
   "123Wonen": 0,
-  "BPD Woningfonds": 2,
+  "BPD Woningfonds": 3,
   "Ikwilhuren (MVGM)": 0,
   "MijnDAK Midden-Holland": 0,
-  "Rotsvast": 37,
+  "Rotsvast": 38,
   "Stienstra Wonen": 0,
   "VB&T Verhuurmakelaars": 0,
   "Vesteda": 0
@@ -151,7 +151,9 @@
   "https://middenholland.mijndak.nl/HuisDetails?PublicatieId=396221": 1797439831.3008616,
   "https://middenholland.mijndak.nl/HuisDetails?PublicatieId=396420": 1797535518.8676229,
   "https://middenholland.mijndak.nl/HuisDetails?PublicatieId=396516": 1797561568.3070374,
+  "https://middenholland.mijndak.nl/HuisDetails?PublicatieId=396518": 1798129063.3788743,
   "https://middenholland.mijndak.nl/HuisDetails?PublicatieId=396648": 1797559484.7423024,
+  "https://middenholland.mijndak.nl/HuisDetails?PublicatieId=397000": 1798129063.378878,
   "https://middenholland.mijndak.nl/HuisDetails?PublicatieId=397034": 1797868285.9153347,
   "https://middenholland.mijndak.nl/HuisDetails?PublicatieId=397224": 1797870042.561863,
   "https://middenholland.mijndak.nl/HuisDetails?PublicatieId=397267": 1797987128.1790767,
