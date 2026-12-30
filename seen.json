@@ -1,10 +1,10 @@
 {
  "fails": {
   "123Wonen": 0,
-  "BPD Woningfonds": 25,
+  "BPD Woningfonds": 0,
   "Ikwilhuren (MVGM)": 0,
   "MijnDAK Midden-Holland": 0,
-  "Rotsvast": 1119,
+  "Rotsvast": 1120,
   "Stienstra Wonen": 0,
   "VB&T Verhuurmakelaars": 0,
   "Vesteda": 0
@@ -168,6 +168,7 @@
   "https://middenholland.mijndak.nl/HuisDetails?PublicatieId=397997": 1798469236.9639792,
   "https://middenholland.mijndak.nl/HuisDetails?PublicatieId=398066": 1798595134.5313652,
   "https://middenholland.mijndak.nl/HuisDetails?PublicatieId=398252": 1798617505.180469,
+  "https://middenholland.mijndak.nl/HuisDetails?PublicatieId=398306": 1798629268.2607772,
   "https://middenholland.mijndak.nl/HuisDetails?PublicatieId=398366": 1798629022.4276505,
   "https://vbtverhuurmakelaars.nl/woning/gouda-plateelstraat-76": 1796850583.8002367,
   "https://vbtverhuurmakelaars.nl/woning/gouda-vest-7-d": 1792752817.4736712,
